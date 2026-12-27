@@ -1,50 +1,15 @@
 {
   "username": "SergeantYeet",
-  "generated_at": "2026-12-26T13:06:12.968862+00:00",
+  "generated_at": "2026-12-27T13:20:01.306560+00:00",
   "total": 0,
   "current_streak": 0,
   "longest_streak": 0,
   "best_day": {
-    "date": "2025-12-21",
+    "date": "2025-12-28",
     "count": 0,
     "level": 0
   },
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-22",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-24",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-25",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-27",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-28",
       "count": 0,
@@ -1862,6 +1827,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 2
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
